@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Riyadh Prayer Times</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="" width="28" height="28">
+    <div class="titles">
+      <h1>Riyadh Prayer Times</h1>
+      <p id="dates"></p>
+    </div>
+    <button id="gear" class="icon-btn" title="Settings" aria-label="Settings" aria-expanded="false">⚙</button>
+  </header>
+
+  <!-- Settings panel -->
+  <section id="settings" class="settings" hidden>
+    <p class="field-label">Location</p>
+    <div class="seg" role="radiogroup">
+      <label><input type="radio" name="loc" value="riyadh"><span>Riyadh</span></label>
+      <label><input type="radio" name="loc" value="gps"><span>My location (GPS)</span></label>
+    </div>
+    <div id="gpsRow" class="gps-row" hidden>
+      <span id="gpsInfo">No location saved yet</span>
+      <button id="gpsBtn" class="small-btn">Update location</button>
+    </div>
+    <p id="gpsError" class="error" hidden></p>
+
+    <label class="field-label" for="fiqh">Fiqh settings (Asr time)</label>
+    <select id="fiqh">
+      <option value="standard">Standard – Shafi'i, Maliki, Hanbali</option>
+      <option value="hanafi">Hanafi</option>
+    </select>
+
+    <label class="field-label" for="method">Calculation method</label>
+    <select id="method"></select>
+    <p class="hint">Umm al-Qura is the official method in Saudi Arabia.</p>
+  </section>
+
+  <section class="next">
+    <p class="label">Next prayer · <span id="placeLabel">Riyadh</span></p>
+    <p class="name"><span id="nextName">–</span> <span id="nextAr" class="ar"></span></p>
+    <p class="countdown" id="countdown">--:--</p>
+    <p class="at" id="nextAt"></p>
+  </section>
+
+  <ul id="list"></ul>
+
+  <label class="toggle">
+    <input type="checkbox" id="reminders">
+    <span>Remind me 10 minutes before each prayer</span>
+  </label>
+
+  <a id="siteLink" class="cta" target="_blank" rel="noopener">Full Riyadh monthly timetable →</a>
+
+  <footer id="footer"></footer>
+
+  <script src="lib/adhan.umd.min.js"></script>
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
