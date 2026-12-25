@@ -1,10 +1,10 @@
-# Riyadh Prayer Times – Chrome extension
+# Riyadh Prayer Times – Chrome & Edge extension
 
 See today's prayer times for Riyadh at a glance, with a live countdown to the next salah on your browser toolbar.
 
 Built by [Riyadh Prayer Times](https://riyadhsalahtimes.com/) for the Riyadh community.
 
-**Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/dmcceidbldfkjljiameidcgcdnpfijbp) · Microsoft Edge Add-ons (in review)
+**Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/dmcceidbldfkjljiameidcgcdnpfijbp) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/giigihfmcifnjbajdmbobbemhhloioah)
 
 ## Features
 
